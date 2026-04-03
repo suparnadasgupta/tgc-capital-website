@@ -1177,62 +1177,54 @@ body.modal-open {
   background: var(--ink);
 }
 .portfolio-section .section-header { border-bottom-color: rgba(184, 160, 106, 0.15); }
-.portfolio-scroll {
+.portfolio-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 1px;
-  background: rgba(184, 160, 106, 0.12);
-  margin-bottom: 1px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
-.portfolio-scroll-2 { margin-top: 0; }
 .port-card {
-  background: #141414;
-  padding: 22px 20px;
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 28px 20px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   transition: background var(--duration-fast), transform var(--duration-fast);
 }
 .port-card:hover {
-  background: #1E1E1E;
+  background: #242424;
+  transform: translateY(-4px);
 }
-.port-sector {
-  font-size: 8.5px;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  margin-bottom: 8px;
+.port-logo {
+  width: 100%;
+  max-width: 140px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 16px;
+  filter: brightness(0) invert(1);
+  opacity: 0.85;
+  transition: opacity var(--duration-fast);
 }
-.port-name {
-  font-family: var(--font-heading);
-  font-size: 16px;
-  font-weight: 400;
-  color: var(--white);
-  margin-bottom: 4px;
+.port-card:hover .port-logo {
+  filter: none;
+  opacity: 1;
 }
 .port-desc {
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.3);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.4);
   line-height: 1.5;
 }
-.portfolio-also {
-  margin-top: 20px;
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-.portfolio-also-label {
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.25);
-  letter-spacing: 0.1em;
-}
-.portfolio-also-list {
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.35);
+.port-card:hover .port-desc {
+  color: rgba(255, 255, 255, 0.7);
 }
 
 @media (max-width: 1000px) {
-  .portfolio-scroll { grid-template-columns: repeat(3, 1fr); }
+  .portfolio-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
 }
 @media (max-width: 600px) {
-  .portfolio-scroll { grid-template-columns: 1fr 1fr; }
+  .portfolio-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .port-card { padding: 20px 14px 16px; }
 }
 
 /* ─── TEAM ─────────────────────────────────────────── */
