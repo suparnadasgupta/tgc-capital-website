@@ -915,8 +915,21 @@ body.modal-open {
   inset: 0;
   background: linear-gradient(135deg, rgba(92, 26, 42, 0.08), rgba(232, 115, 74, 0.05));
 }
+.image-break--full {
+  height: auto;
+  background: var(--white);
+}
+.image-break--full img {
+  height: auto;
+  max-height: 360px;
+  object-position: center;
+}
+.image-break--full .image-break-overlay {
+  display: none;
+}
 @media (max-width: 600px) {
   .image-break { height: 180px; }
+  .image-break--full img { max-height: 220px; }
 }
 
 /* ─── HYPERSCALING PRINCIPLES ─────────────────────── */
@@ -1443,7 +1456,7 @@ body.modal-open {
 
 /* ─── TGC ADVANTAGE ───────────────────────────────── */
 .tgc-advantage-section {
-  background: var(--ink);
+  background: #1C2028;
   padding: 72px 0;
 }
 .tgc-adv-layout {
@@ -1453,8 +1466,8 @@ body.modal-open {
   align-items: start;
 }
 .tgc-adv-left {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
   padding: 48px 40px;
 }
