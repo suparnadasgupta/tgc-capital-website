@@ -289,6 +289,25 @@
     });
   }
 
+  /* ─── QUOTE VIDEO PLAY/PAUSE ─────────────────────── */
+  var quoteVideo = document.getElementById('quote-video');
+  var quoteBtn = document.getElementById('quote-video-btn');
+
+  if (quoteVideo && quoteBtn) {
+    quoteBtn.addEventListener('click', function () {
+      if (quoteVideo.paused) {
+        quoteVideo.play();
+        quoteBtn.classList.add('is-playing');
+      } else {
+        quoteVideo.pause();
+        quoteBtn.classList.remove('is-playing');
+      }
+    });
+    quoteVideo.addEventListener('ended', function () {
+      quoteBtn.classList.remove('is-playing');
+    });
+  }
+
   /* ─── FAQ ACCORDION ─────────────────────────────── */
   document.querySelectorAll('.faq-q').forEach(function (btn) {
     btn.addEventListener('click', function () {
