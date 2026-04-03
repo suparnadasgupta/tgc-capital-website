@@ -289,6 +289,22 @@
     });
   }
 
+  /* ─── TGC ADVANTAGE ACCORDION ────────────────────── */
+  document.querySelectorAll('.tgc-adv-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.tgc-adv-item').forEach(function (i) {
+        i.classList.remove('open');
+        i.querySelector('.tgc-adv-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
   /* ─── QUOTE VIDEO PLAY/PAUSE ─────────────────────── */
   var quoteVideo = document.getElementById('quote-video');
   var quoteBtn = document.getElementById('quote-video-btn');
