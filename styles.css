@@ -1301,6 +1301,67 @@ body.modal-open {
   .process-steps { grid-template-columns: 1fr; }
 }
 
+/* ─── WHAT FOUNDERS GAIN ──────────────────────────── */
+.founders-gain-section {
+  background: var(--maroon-pale);
+  padding: 72px 0;
+}
+.founders-gain-header {
+  margin-bottom: 44px;
+}
+.founders-gain-title {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 3.5vw, 38px);
+  font-weight: 700;
+  color: var(--maroon);
+  margin-bottom: 14px;
+}
+.founders-gain-title em {
+  font-style: italic;
+}
+.founders-gain-sub {
+  font-size: 16px;
+  color: var(--ink-light);
+  line-height: 1.7;
+  max-width: 540px;
+}
+.founders-gain-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.fg-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 28px 24px;
+  border-top: 3px solid var(--maroon);
+  transition: transform var(--duration-fast), box-shadow var(--duration-fast);
+}
+.fg-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(100, 20, 40, 0.08);
+}
+.fg-card-title {
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--maroon);
+  margin-bottom: 12px;
+}
+.fg-card-desc {
+  font-size: 13.5px;
+  color: var(--ink-light);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .founders-gain-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .founders-gain-grid { grid-template-columns: 1fr; }
+  .founders-gain-section { padding: 52px 0; }
+}
+
 /* ─── PORTFOLIO ────────────────────────────────────── */
 .portfolio-section {
   background: var(--ink);
