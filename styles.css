@@ -1240,58 +1240,76 @@ body.modal-open {
 .team-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1px;
-  background: var(--rule);
+  gap: 24px;
 }
 .team-card {
-  background: var(--white);
-  padding: 28px 24px;
-  transition: background var(--duration-fast), transform var(--duration-fast);
+  text-align: center;
+  transition: transform var(--duration-fast);
 }
 .team-card:hover {
-  background: var(--maroon-pale);
+  transform: translateY(-4px);
 }
-.team-initials {
-  width: 48px; height: 48px;
-  border-radius: 50%;
-  background: var(--maroon);
-  color: var(--white);
+.team-photo-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  background: var(--rule);
+}
+.team-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--duration-fast);
+}
+.team-card:hover .team-photo {
+  transform: scale(1.04);
+}
+.team-linkedin {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.05em;
-  margin-bottom: 14px;
-  transition: transform var(--duration-fast) var(--ease-spring);
+  color: #0A66C2;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
 }
-.team-card:hover .team-initials {
-  transform: scale(1.08);
+.team-linkedin svg {
+  width: 18px;
+  height: 18px;
+}
+.team-card:hover .team-linkedin {
+  opacity: 1;
+  transform: translateY(0);
+}
+.team-linkedin:hover {
+  background: #0A66C2;
+  color: var(--white);
 }
 .team-name {
   font-family: var(--font-heading);
   font-size: 18px;
   font-weight: 400;
   color: var(--ink);
-  margin-bottom: 4px;
-}
-.team-role {
-  font-size: 11px;
-  color: var(--maroon);
-  line-height: 1.5;
-}
-.team-dept {
-  font-size: 10.5px;
-  letter-spacing: 0.1em;
-  color: var(--ink-light);
-  margin-top: 2px;
+  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {
-  .team-grid { grid-template-columns: repeat(3, 1fr); }
+  .team-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
 }
 @media (max-width: 600px) {
-  .team-grid { grid-template-columns: 1fr 1fr; }
+  .team-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .team-linkedin { opacity: 1; transform: translateY(0); }
 }
 
 /* ─── FAQ ──────────────────────────────────────────── */
