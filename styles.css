@@ -430,9 +430,10 @@ body.nav-open { overflow: hidden; }
   font-size: var(--text-base);
   color: rgba(255, 255, 255, 0.52);
   line-height: 1.85;
-  max-width: 400px;
+  max-width: 480px;
   position: relative;
   margin-bottom: 36px;
+  text-align: left;
 }
 .hero-actions {
   display: flex;
