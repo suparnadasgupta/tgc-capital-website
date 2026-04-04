@@ -384,7 +384,7 @@ body.nav-open { overflow: hidden; }
   padding-top: var(--nav-height);
 }
 .hero-left {
-  background: var(--ink);
+  background: #1E2330;
   padding: 80px 56px;
   display: flex;
   flex-direction: column;
@@ -428,7 +428,7 @@ body.nav-open { overflow: hidden; }
 }
 .hero-body {
   font-size: var(--text-base);
-  color: rgba(255, 255, 255, 0.52);
+  color: rgba(255, 255, 255, 0.7);
   line-height: 1.85;
   max-width: 480px;
   position: relative;
