@@ -267,6 +267,11 @@
     watchCta.addEventListener('click', openVideoModal);
   }
 
+  var discoverCta = document.getElementById('discover-cta');
+  if (discoverCta) {
+    discoverCta.addEventListener('click', openVideoModal);
+  }
+
   if (modalClose) {
     modalClose.addEventListener('click', closeVideoModal);
   }

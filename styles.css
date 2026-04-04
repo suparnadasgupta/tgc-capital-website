@@ -1177,6 +1177,27 @@ body.modal-open {
   flex-shrink: 0;
   margin-top: 8px;
 }
+.btn-discover {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--accent);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background var(--duration-fast), transform var(--duration-fast), box-shadow var(--duration-fast);
+}
+.btn-discover:hover {
+  background: #d4633c;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(232, 115, 74, 0.3);
+}
 
 @media (max-width: 900px) {
   .quote-section { grid-template-columns: 1fr; }
