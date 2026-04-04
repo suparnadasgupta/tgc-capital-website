@@ -169,10 +169,27 @@
 
 /* ─── RESPONSIVE ───────────────────────────────────── */
 @media (max-width: 900px) {
-  .res-grid { grid-template-columns: 1fr 1fr; }
+  .res-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+}
+@media (max-width: 768px) {
+  .res-hero { padding: 130px 0 40px; }
+  .res-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .res-hero-title { font-size: 36px; }
 }
 @media (max-width: 600px) {
-  .res-hero { padding: 120px 0 36px; }
-  .res-grid { grid-template-columns: 1fr; }
-  .res-card { padding: 24px 20px 20px; }
+  .res-hero { padding: 120px 0 32px; }
+  .res-grid { grid-template-columns: 1fr; gap: 16px; }
+  .res-hero-sub { font-size: 14px; }
+}
+@media (max-width: 480px) {
+  .res-hero { padding: 100px 0 24px; }
+  .res-hero-title { font-size: 28px; }
+  .res-hero-sub { font-size: 13px; margin-bottom: 24px; }
+  .res-grid { gap: 14px; }
+  .res-card-img { height: 160px; }
+  .res-card-body { padding: 18px 16px 14px; }
+  .res-card-title { font-size: 16px; }
+  .res-card-desc { font-size: 13px; }
+  .res-filter { padding: 6px 14px; font-size: 12px; }
+  .res-grid-section { padding: 40px 0 60px; }
 }

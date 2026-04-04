@@ -1990,3 +1990,141 @@ body.modal-open {
   .footer-contact-row { flex-direction: column; align-items: flex-start; }
   .footer-countries { grid-template-columns: 1fr 1fr; }
 }
+
+/* ═══════════════════════════════════════════════════════
+   COMPREHENSIVE RESPONSIVE FIXES — ALL DEVICES
+   ═══════════════════════════════════════════════════════ */
+
+/* ─── 768px TABLET ────────────────────────────────────── */
+@media (max-width: 768px) {
+  .nav-inner { padding: 16px 20px; }
+  .hero-content { padding: 80px 24px 48px; }
+  .hero-kpi-grid { grid-template-columns: 1fr 1fr; }
+  .gateway-stats { gap: 16px; }
+  .quote-left, .quote-right { padding: 48px 28px; }
+  .quote-mark { font-size: 60px; }
+  .focus-num { font-size: 52px; }
+  .principles-list { gap: 0 30px; }
+  .principle { grid-template-columns: 42px 1fr; }
+  .partner-layout { gap: 32px; }
+  .partner-cards { grid-template-columns: 1fr; gap: 12px; }
+  .founders-gain-grid { gap: 16px; }
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .tgc-adv-layout { gap: 32px; }
+  .tgc-adv-left { padding: 40px 28px; }
+  .tgc-adv-icon { width: 36px; height: 36px; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .faq-grid { gap: 28px; }
+  .faq-aside { padding: 40px 28px; }
+  .cta-inner { gap: 36px; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-inner { gap: 36px; }
+  .footer-hq-grid { gap: 24px; }
+  .footer-contact-row { gap: 24px; }
+  .footer-countries { grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+}
+
+/* ─── 480px SMALL PHONE ───────────────────────────────── */
+@media (max-width: 480px) {
+  .container { padding: 0 14px; }
+  .nav-inner { padding: 14px 14px; }
+  .nav-logo-img { height: 28px; }
+  .hero-content { padding: 84px 16px 36px; }
+  .hero-headline { font-size: clamp(28px, 7vw, 48px); margin-bottom: 16px; }
+  .hero-body { font-size: 14px; max-width: 100%; margin-bottom: 24px; }
+  .hero-kpi-grid { grid-template-columns: 1fr; margin-top: 32px; }
+  .hero-kpi { padding: 16px 18px; }
+  .gateway-badge { padding: 12px 14px; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .gateway-stats { flex-direction: column; gap: 6px; }
+  .gateway-stat { flex-direction: row; gap: 6px; }
+  .gateway-stat-num { font-size: 14px; }
+  .gateway-stat-desc { font-size: 10px; }
+  .section { padding: 48px 0; }
+  .section-title { font-size: clamp(22px, 5vw, 32px); }
+  .section-header { margin-bottom: 28px; }
+  .wewhat-grid { gap: 28px; }
+  .wewhat-item { gap: 10px; }
+  .wewhat-text { font-size: 14px; }
+  .quote-left, .quote-right { padding: 32px 16px; }
+  .quote-mark { font-size: 36px; }
+  .quote-text { font-size: 16px; }
+  .quote-right-title { font-size: 20px; }
+  .quote-checklist { gap: 10px; }
+  .quote-checklist li { font-size: 13px; gap: 10px; }
+  .btn-discover { padding: 12px 24px; font-size: 10px; }
+  .focus-card { padding: 24px 16px; }
+  .focus-num { font-size: 38px; top: 10px; right: 12px; }
+  .focus-title { font-size: 16px; }
+  .focus-body { font-size: 13px; }
+  .principles-section { padding: 44px 0 32px; }
+  .principles-title { font-size: 24px; }
+  .principles-sub { font-size: 14px; }
+  .principle { grid-template-columns: 32px 1fr; padding: 18px 0; }
+  .principle-name { font-size: 17px; }
+  .principle-desc { font-size: 13px; }
+  .partner-section { padding: 44px 0; }
+  .partner-title { font-size: 24px; margin-bottom: 20px; }
+  .partner-criteria { gap: 14px; margin-bottom: 20px; }
+  .partner-criteria li { font-size: 14px; }
+  .partner-card { padding: 20px 16px; }
+  .partner-card-title { font-size: 14px; }
+  .partner-card-desc { font-size: 12px; }
+  .founders-gain-section { padding: 44px 0; }
+  .founders-gain-title { font-size: 24px; }
+  .founders-gain-grid { grid-template-columns: 1fr; gap: 12px; }
+  .fg-card { padding: 22px 18px; }
+  .fg-card-title { font-size: 15px; }
+  .fg-card-desc { font-size: 13px; }
+  .portfolio-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .port-card { padding: 16px 12px 14px; border-radius: 8px; }
+  .port-logo { max-width: 100px; height: 45px; margin-bottom: 10px; }
+  .port-desc { font-size: 11px; }
+  .tgc-advantage-section { padding: 44px 0; }
+  .tgc-adv-left { padding: 24px 18px; border-radius: 12px; }
+  .tgc-adv-title { font-size: 26px; }
+  .tgc-adv-sub { font-size: 13px; }
+  .tgc-adv-icon { width: 32px; height: 32px; }
+  .tgc-adv-icon svg { width: 15px; height: 15px; }
+  .tgc-adv-label { font-size: 14px; }
+  .tgc-adv-a { font-size: 13px; padding-left: 40px; margin-left: 16px; }
+  .tgc-adv-q { gap: 12px; padding: 16px 0; }
+  .team-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .team-name { font-size: 15px; }
+  .team-linkedin { width: 28px; height: 28px; }
+  .team-linkedin svg { width: 14px; height: 14px; }
+  .faq-section { padding: 44px 0; }
+  .faq-grid { gap: 14px; }
+  .faq-aside { padding: 28px 18px; border-radius: 6px; }
+  .faq-aside-title { font-size: 20px; }
+  .faq-q span:first-child { font-size: 14px; }
+  .faq-item.open .faq-a { max-height: 500px; font-size: 13px; }
+  .cta-section { padding: 0; }
+  .cta-inner { padding: 36px 16px; gap: 20px; }
+  .cta-headline { font-size: 20px; }
+  .cta-sub { font-size: 13px; }
+  .cta-office { margin-bottom: 8px; }
+  .co-addr { font-size: 12px; }
+  .cta-input { font-size: 14px; padding: 12px; }
+  .cta-submit { padding: 13px; font-size: 10px; }
+  .footer-inner { padding: 40px 0 36px; gap: 20px; }
+  .footer-section-title { margin-bottom: 20px; }
+  .footer-hq-country { font-size: 14px; }
+  .footer-hq-addr { font-size: 12px; }
+  .footer-contact-row { gap: 16px; }
+  .footer-contact-btn { padding: 12px 28px; font-size: 13px; }
+  .footer-country { font-size: 13px; }
+  .footer-countries { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .footer-flag { width: 22px; height: 16px; }
+}
+
+/* ─── 360px ULTRA-SMALL ───────────────────────────────── */
+@media (max-width: 360px) {
+  .container { padding: 0 12px; }
+  .hero-headline { font-size: 26px; }
+  .hero-body { font-size: 13px; }
+  .hero-kpi-num { font-size: 24px; }
+  .section-title { font-size: 20px; }
+  .portfolio-grid { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: 1fr; }
+  .footer-countries { grid-template-columns: 1fr; }
+}
