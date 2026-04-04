@@ -110,6 +110,9 @@ ul { list-style: none; }
 @media (max-width: 768px) {
   .container { padding: 0 24px; }
 }
+@media (max-width: 400px) {
+  .container { padding: 0 16px; }
+}
 
 /* ─── FOCUS STYLES ─────────────────────────────────── */
 :focus-visible {
@@ -744,6 +747,13 @@ body.modal-open {
   .gateway-badge { padding: 16px 24px; gap: 16px; }
   .gateway-stats { gap: 20px; }
 }
+@media (max-width: 480px) {
+  .gateway-badge { padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .gateway-stats { flex-direction: column; gap: 8px; }
+  .gateway-stat { flex-direction: row; gap: 6px; }
+  .gateway-stat-num { font-size: 14px; }
+  .gateway-stat-desc { font-size: 10px; }
+}
 
 /* ─── SECTIONS ─────────────────────────────────────── */
 .section {
@@ -1163,6 +1173,12 @@ body.modal-open {
 
 @media (max-width: 768px) {
   .focus-grid { grid-template-columns: 1fr; }
+  .focus-card { padding: 32px 24px; }
+}
+@media (max-width: 480px) {
+  .focus-num { font-size: 42px; top: 12px; right: 16px; }
+  .focus-card { padding: 28px 20px; }
+  .focus-title { font-size: 18px; }
 }
 
 /* ─── QUOTE / FOUNDER MESSAGE ──────────────────────── */
@@ -1253,6 +1269,14 @@ body.modal-open {
 @media (max-width: 900px) {
   .quote-section { grid-template-columns: 1fr; }
   .quote-left, .quote-right { padding: 56px 28px; }
+}
+@media (max-width: 600px) {
+  .quote-left, .quote-right { padding: 40px 20px; }
+  .quote-mark { font-size: 48px; margin-bottom: 10px; }
+  .quote-text { font-size: 18px; }
+  .quote-right-title { font-size: 22px; }
+  .quote-checklist { gap: 12px; }
+  .quote-checklist li { font-size: 14px; }
 }
 
 /* ─── PROCESS ──────────────────────────────────────── */
@@ -1570,6 +1594,15 @@ body.modal-open {
 @media (max-width: 900px) {
   .tgc-adv-layout { grid-template-columns: 1fr; gap: 36px; }
 }
+@media (max-width: 600px) {
+  .tgc-advantage-section { padding: 52px 0; }
+  .tgc-adv-left { padding: 32px 24px; }
+  .tgc-adv-title { font-size: 28px; }
+  .tgc-adv-icon { width: 34px; height: 34px; }
+  .tgc-adv-icon svg { width: 16px; height: 16px; }
+  .tgc-adv-label { font-size: 15px; }
+  .tgc-adv-a { padding-left: 42px; margin-left: 17px; }
+}
 
 /* ─── TEAM ─────────────────────────────────────────── */
 .team-section { background: var(--cream); }
@@ -1763,8 +1796,14 @@ body.modal-open {
 }
 
 @media (max-width: 900px) {
-  .faq-grid { grid-template-columns: 1fr; }
+  .faq-grid { grid-template-columns: 1fr; gap: 24px; }
   .faq-aside { position: relative; top: 0; }
+}
+@media (max-width: 600px) {
+  .faq-grid { gap: 16px; }
+  .faq-aside { padding: 32px 24px; }
+  .faq-aside-title { font-size: 22px; }
+  .faq-q span:first-child { font-size: 15px; }
 }
 
 /* ─── CTA / CONTACT ────────────────────────────────── */
@@ -1905,6 +1944,13 @@ body.modal-open {
   .cta-offices { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
 }
+@media (max-width: 600px) {
+  .cta-section { padding: 0; }
+  .cta-inner { padding: 40px 20px; }
+  .cta-headline { font-size: 24px; }
+  .cta-sub { font-size: 14px; }
+  .co-addr { font-size: 12px; }
+}
 
 /* ─── FOOTER ───────────────────────────────────────── */
 .footer {
@@ -1925,7 +1971,7 @@ body.modal-open {
 }
 .footer-section-title {
   font-family: var(--font-heading);
-  font-size: 26px;
+  font-size: clamp(20px, 3vw, 26px);
   font-weight: 400;
   color: var(--white);
   margin-bottom: 28px;
