@@ -2117,6 +2117,53 @@ body.modal-open {
   .footer-flag { width: 22px; height: 16px; }
 }
 
+/* ─── MOBILE FONT VISIBILITY FIXES ────────────────────── */
+@media (max-width: 900px) {
+  /* Hero — darken overlay for white text readability */
+  .hero-bg-overlay {
+    background: linear-gradient(135deg, rgba(30, 35, 48, 0.9) 0%, rgba(30, 35, 48, 0.8) 50%, rgba(30, 35, 48, 0.88) 100%);
+  }
+  .hero-headline { color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+  .hero-body { color: rgba(255, 255, 255, 0.85); }
+  .hero-kpi-num { color: #FFFFFF; }
+  .hero-kpi-label { color: rgba(255, 255, 255, 0.7); }
+  .hero-kpi { background: rgba(30, 35, 48, 0.8); }
+
+  /* Gateway Badge — ensure white text visible on gradient */
+  .gateway-badge-label { color: rgba(255, 255, 255, 0.9); }
+  .gateway-stat-num { color: #FFFFFF; }
+  .gateway-stat-desc { color: rgba(255, 255, 255, 0.85); }
+
+  /* Quote left — darken overlay for white italic text */
+  .quote-left {
+    background: linear-gradient(135deg, rgba(92, 26, 42, 0.95), rgba(92, 26, 42, 0.92)), url('images/engage.jpg') center/cover no-repeat;
+  }
+  .quote-text { color: #FFFFFF; }
+  .quote-attr { color: rgba(255, 255, 255, 0.65); }
+
+  /* Portfolio section — white text on navy */
+  .section-title--light { color: #FFFFFF; text-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+  .port-desc { color: rgba(255, 255, 255, 0.65); }
+
+  /* TGC Advantage — white text on dark */
+  .tgc-adv-title { color: #FFFFFF; text-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+  .tgc-adv-sub { color: rgba(255, 255, 255, 0.65); }
+  .tgc-adv-label { color: #FFFFFF; }
+  .tgc-adv-a { color: rgba(255, 255, 255, 0.65); }
+
+  /* FAQ aside — white text on maroon */
+  .faq-aside-title { color: #FFFFFF; }
+  .faq-aside-body { color: rgba(255, 255, 255, 0.7); }
+
+  /* Footer — white text on dark */
+  .footer-section-title { color: #FFFFFF; }
+  .footer-hq-country { color: #FFFFFF; }
+  .footer-hq-addr { color: rgba(255, 255, 255, 0.7); }
+  .footer-email-line { color: rgba(255, 255, 255, 0.6); }
+  .footer-email-line a { color: #FFFFFF; }
+  .footer-country { color: rgba(255, 255, 255, 0.85); }
+}
+
 /* ─── 360px ULTRA-SMALL ───────────────────────────────── */
 @media (max-width: 360px) {
   .container { padding: 0 12px; }
